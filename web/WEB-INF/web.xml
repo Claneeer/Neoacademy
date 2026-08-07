@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="3.1" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd">
+    <servlet>
+        <servlet-name>RecuperarSenha2</servlet-name>
+        <servlet-class>controller.RecuperarSenha2</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>RecuperarSenha3</servlet-name>
+        <servlet-class>controller.RecuperarSenha3</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>RecuperarSenha1</servlet-name>
+        <servlet-class>controller.RecuperarSenha1</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>RecuperarSenha2</servlet-name>
+        <url-pattern>/recuperar_senha2.do</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>RecuperarSenha3</servlet-name>
+        <url-pattern>/recuperar_senha3.do</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>RecuperarSenha1</servlet-name>
+        <url-pattern>/recuperar_senha1.do</url-pattern>
+    </servlet-mapping>
+    <session-config>
+        <session-timeout>
+            30
+        </session-timeout>
+    </session-config>
+</web-app>

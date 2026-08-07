@@ -1,0 +1,74 @@
+# ─── Build Output ───────────────────────────────────────────────
+build/
+dist/
+target/
+
+# ─── NetBeans IDE ────────────────────────────────────────────────
+nbproject/private/
+nbproject/Makefile-*.mk
+nbproject/Package-*.bash
+nbbuild/
+nbdist/
+
+# ─── NetBeans (projeto privado) ──────────────────────────────────
+.nb-gradle/
+
+# ─── GlassFish / Application Server ─────────────────────────────
+setup/
+*.war
+*.ear
+*.jar
+
+# ─── Java ────────────────────────────────────────────────────────
+*.class
+*.log
+hs_err_pid*
+replay_pid*
+
+# ─── Banco de Dados / Credenciais ────────────────────────────────
+# ATENÇÃO: nunca suba senhas ou credenciais reais!
+# Considere usar variáveis de ambiente ou um arquivo .env
+
+# ─── SO Windows ──────────────────────────────────────────────────
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ─── SO macOS ────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# ─── SO Linux ────────────────────────────────────────────────────
+*~
+.directory
+.Trash-*
+
+# ─── IDEs e Editores ─────────────────────────────────────────────
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ─── Logs ────────────────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ─── Uploads de usuários (não versionar arquivos enviados) ───────
+web/uploads/
